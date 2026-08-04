@@ -4,6 +4,7 @@
   background-image: url(../img/banner-homepage-mobile.png);
   background-repeat: no-repeat;
   background-size: cover;
+  background-position: center;
 }
 .hero h2 {
   padding: 88px 24px;
