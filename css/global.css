@@ -50,6 +50,12 @@ section.hero{
   width: 100%;
 }
 
+.hero,
+.bottom-hero {
+  width: 100%;
+  margin: 0;
+}
+
 .section-title{
   width: 280px;
   margin: 0 auto 32px;
@@ -74,6 +80,18 @@ h1 {
   background-color: var(--secondary-color);
   border: none;
   margin: 16px auto 32px;
+}
+
+.content-title{
+  font-size: 28px;
+  font-weight: var(--text-weight);
+  margin: 0 0 24px;
+}
+
+.content-text{
+  font-size: 28px;
+  font-weight: var(--text-weight);
+  line-height: 32px;
 }
 
 .button{
