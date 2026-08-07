@@ -46,7 +46,7 @@ section {
   margin: 88px auto;
 }
 
-section.hero{
+section.hero,section.japan-hero{
   width: 100%;
 }
 
