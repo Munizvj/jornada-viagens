@@ -39,6 +39,21 @@
     background-position: center;
 }
 
+.payments .content-container .image-gallery .image.fourth{
+    background: url(../img/montagem-japao-1.png) no-repeat;
+    background-size: cover;
+}
+
+.payments .content-container .image-gallery .image.fifth{
+    background: url(../img/montagem-japao-2.png) no-repeat;
+    background-size: cover;
+}
+
+.payments .content-container .image-gallery .image.sixth{
+    background: url(../img/montagem-japao-3.png) no-repeat;
+    background-size: cover;
+}
+
 .payments .content-container .image-gallery .image.colspan-2{
     grid-column: span 2;
 }
@@ -66,6 +81,24 @@
 
 .payments .content-container .image-gallery .image.colspan-2{
     grid-column: span 2;
+}
+
+.payments .content-container .image-gallery .image.fourth{
+    background: url(../img/montagem-japao-1-tablet.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.payments .content-container .image-gallery .image.fifth{
+    background: url(../img/montagem-japao-2-tablet.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.payments .content-container .image-gallery .image.sixth{
+    background: url(../img/montagem-japao-3-tablet.png) no-repeat;
+    background-size: cover;
+    background-position: center;
 }
 }
 
