@@ -1,3 +1,17 @@
+.payments .price h2{
+    font-size: 40px;
+}
+
+.payments .price .price-content-text{
+    font-weight: var(--title-weight);
+    font-size: 28px;
+    margin: 0 0 24px;
+}
+
+.payments .price footer{
+    margin-top: 24px;
+}
+
 .payments .content-container .image-gallery{
     display: grid;
     grid-template-columns: 1fr 1fr;
