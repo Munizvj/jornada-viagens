@@ -1,3 +1,17 @@
+.payments .price h2{
+    font-size: 40px;
+}
+
+.payments .price .price-content-text{
+    font-weight: var(--title-weight);
+    font-size: 28px;
+    margin: 0 0 24px;
+}
+
+.payments .price footer{
+    margin-top: 24px;
+}
+
 .payments .content-container .image-gallery{
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -23,6 +37,21 @@
     background: url(../img/gallery-people.png) no-repeat;
     background-size: cover;
     background-position: center;
+}
+
+.payments .content-container .image-gallery .image.fourth{
+    background: url(../img/montagem-japao-1.png) no-repeat;
+    background-size: cover;
+}
+
+.payments .content-container .image-gallery .image.fifth{
+    background: url(../img/montagem-japao-2.png) no-repeat;
+    background-size: cover;
+}
+
+.payments .content-container .image-gallery .image.sixth{
+    background: url(../img/montagem-japao-3.png) no-repeat;
+    background-size: cover;
 }
 
 .payments .content-container .image-gallery .image.colspan-2{
@@ -52,6 +81,24 @@
 
 .payments .content-container .image-gallery .image.colspan-2{
     grid-column: span 2;
+}
+
+.payments .content-container .image-gallery .image.fourth{
+    background: url(../img/montagem-japao-1-tablet.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.payments .content-container .image-gallery .image.fifth{
+    background: url(../img/montagem-japao-2-tablet.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.payments .content-container .image-gallery .image.sixth{
+    background: url(../img/montagem-japao-3-tablet.png) no-repeat;
+    background-size: cover;
+    background-position: center;
 }
 }
 
