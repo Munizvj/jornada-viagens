@@ -69,23 +69,74 @@
     <section class="hero">
       <div class="hero-img3">
         <div class="background-title">
-        <h2>Entre em Contato!</h2>
-        <hr />
-      </div>
-      <p class="hero-subtitle">Dúvidas, sugestões, problemas para resolver? Temos uma equipe de plantão para ajudar você!</p>
+          <h2>Entre em Contato!</h2>
+          <hr />
+        </div>
+        <p class="hero-subtitle">
+          Dúvidas, sugestões, problemas para resolver? Temos uma equipe de
+          plantão para ajudar você!
+        </p>
       </div>
     </section>
-    <section class="formulary">
+    <section class="contact">
       <div class="section-title">
         <h2>Preencha o formulário:</h2>
         <hr />
       </div>
       <div>
-        <p class="content-text">Temos uma equipe sempre em prontidão para resolver suas dúvidas, problemas, trazer dicas e orientações objetivas para tornar sua experiência o mais prazerosa e tranquila possível. Preencha seus dados que vamos retornar seu contato conforme a urgência do seu chamado. Pode confiar!</p>
+        <p class="content-text">
+          Temos uma equipe sempre em prontidão para resolver suas dúvidas,
+          problemas, trazer dicas e orientações objetivas para tornar sua
+          experiência o mais prazerosa e tranquila possível. Preencha seus dados
+          que vamos retornar seu contato conforme a urgência do seu chamado.
+          Pode confiar!
+        </p>
       </div>
     </section>
-    <section>
-      <input type="text" name="name">
+    <section class="personal-data">
+      <div>
+        <input
+          id="name"
+          type="text"
+          name="userName"
+          placeholder="Seu nome"
+          required
+        />
+        <br />
+        <input
+          id="phone"
+          type="tel"
+          name="userPhone"
+          placeholder="Telefone"
+          required
+        />
+        <br />
+        <input
+          id="email"
+          type="email"
+          name="userEmail"
+          placeholder="Email"
+          required
+        />
+        <br />
+        <input
+          id="subject"
+          type="text"
+          name="subject"
+          placeholder="Assunto"
+          required
+        />
+        <br />
+        <h4>Assunto</h4>
+        <textarea
+          class="userComment"
+          name="userComment"
+          id="comment"
+        ></textarea>
+      </div>
+      <div class="button-wrapper">
+        <button class="button">Enviar!</button>
+      </div>
     </section>
   </body>
 </html>
