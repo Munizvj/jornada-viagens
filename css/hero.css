@@ -1,6 +1,7 @@
 .hero .hero-img,
 .bottom-hero .hero-img,
-.bottom-hero .hero-img2 {
+.bottom-hero .hero-img2,
+.hero-img3 {
     height: 400px;
     width: 100%;
 }
@@ -9,6 +10,43 @@
     background: url(../img/banner-homepage-mobile.png) no-repeat;
     background-size: cover;
     background-position: center;
+}
+
+.hero .hero-img3{
+  background: url(../img/background3.png) no-repeat;
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  padding: 81px;          
+  box-sizing: border-box;
+  align-items: flex-start;
+}
+
+
+.hero .hero-img3 .background-title h2{
+  color: var(--text-secondary-color);
+  font-size: 48px;
+  font-weight: 800;
+  margin: 0;
+  padding: 0;
+  white-space: wrap;
+}
+
+.hero .hero-img3 .background-title hr{
+  width: 280px;
+  height: 4px;
+  background-color: var(--secondary-color);
+  border: none;
+}
+
+.hero .hero-img3 .hero-subtitle{
+  color: var(--text-secondary-color);
+  font-size: 18px;
+  font-weight: 400;
+  padding-top: 30px;
 }
 
 .bottom-hero .hero-img {
