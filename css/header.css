@@ -46,6 +46,12 @@ nav{
     margin: 16px 0;
 }
 
+.main-header .navigation-menu .pacotes{
+    border-bottom: 2px  solid var(--text-secondary-color);
+    
+}
+
+
 .list-links li a{
     color: var(--text-secondary-color);
     text-decoration: none;
