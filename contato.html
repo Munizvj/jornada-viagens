@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Jornada Viagens, uma agência apaixonada por criar viagens inesquecíveis"
+    />
+    <meta
+      name="og:description"
+      content="Jornada Viagens, uma agência apaixonada por criar viagens inesquecíveis"
+    />
+    <meta
+      name="og:image"
+      content="https://Munizvj.github.io/jornada-viagens/img/paisagem-final.png"
+    />
+    <meta name="og:type" content="website" />
+    <meta name="og:url" content="https://Munizvj.github.io/jornada-viagens" />
+
+    <link rel="icon" href="img/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <title>Formulário</title>
+  </head>
+  <body>
+    <header class="main-header">
+      <a class="logo" href="index.html" title="Voltar para a pagina incial">
+        <img
+          class="img-mobile"
+          src="img/bussola-jornada-branca.png"
+          alt="Bússola do logo Jornada Viagens na cor branca"
+        />
+        <img
+          class="img-desktop"
+          src="img/bussola-texto-branca.png"
+          alt="Logo jornada com texto na cor branca"
+        />
+      </a>
+
+      <div class="navigation-menu">
+        <label for="menu">
+          <img src="img/menu.png" alt="menu" />
+        </label>
+        <input id="menu" type="checkbox" hidden />
+
+        <nav>
+          <ul class="list-links">
+            <li>
+              <a href="blog.html" target="_blank" title="Acessar Blog">Blog</a>
+            </li>
+            <li>
+              <a
+                href="pacotes.html"
+                target="_blank"
+                title="Acessar Pacotes de Viagem"
+                >Pacotes de Viagem</a
+              >
+            </li>
+            <li class="pacotes">
+              <a href="contato.html" target="_blank" title="Acessar Contato"
+                >Contato</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="hero-img3">
+        <div class="background-title">
+          <h2>Entre em Contato!</h2>
+          <hr />
+        </div>
+        <p class="hero-subtitle">
+          Dúvidas, sugestões, problemas para resolver? Temos uma equipe de
+          plantão para ajudar você!
+        </p>
+      </div>
+    </section>
+    <section class="contact">
+      <div class="section-title">
+        <h2>Preencha o formulário:</h2>
+        <hr />
+      </div>
+      <div>
+        <p class="content-text">
+          Temos uma equipe sempre em prontidão para resolver suas dúvidas,
+          problemas, trazer dicas e orientações objetivas para tornar sua
+          experiência o mais prazerosa e tranquila possível. Preencha seus dados
+          que vamos retornar seu contato conforme a urgência do seu chamado.
+          Pode confiar!
+        </p>
+      </div>
+    </section>
+    <section class="personal-data">
+      <div>
+        <input
+          id="name"
+          type="text"
+          name="userName"
+          placeholder="Seu nome"
+          required
+        />
+        <br />
+        <input
+          id="phone"
+          type="tel"
+          name="userPhone"
+          placeholder="Telefone"
+          required
+        />
+        <br />
+        <input
+          id="email"
+          type="email"
+          name="userEmail"
+          placeholder="Email"
+          required
+        />
+        <br />
+        <input
+          id="subject"
+          type="text"
+          name="subject"
+          placeholder="Assunto"
+          required
+        />
+        <br />
+        <h4>Assunto</h4>
+        <textarea
+          class="userComment"
+          name="userComment"
+          id="comment"
+        ></textarea>
+      </div>
+      <div class="button-wrapper">
+        <button class="button">Enviar!</button>
+      </div>
+    </section>
+    <section class="bottom-hero">
+      <div class="hero-img4"></div>
+    </section>
+    <footer class="main-footer">
+      <div class="footer-content">
+        <img src="img/logo-footer.png" alt="Logo completa Jornada Viagens" />
+        <p>Horário de atendimento: 08h - 20h (Segunda a Sábado)</p>
+        <p>Desenvolvido por Alura. Projeto fictício sem fins comerciais.</p>
+      </div>
+      <div class="footer-social">
+        <p>Acesse nossas redes:</p>
+        <a href="#" target="_blank" title="Acesse o Twitter do Jornada Viagens">
+          <img
+            src="img/icon-twitter.png"
+            alt="Icone do twitter na cor branca"
+          />
+        </a>
+        <a
+          href="#"
+          target="_blank"
+          title="Acesse o Instagram do Jornada Viagens"
+        >
+          <img
+            src="img/icon-instagram.png"
+            alt="Icone do instagram na cor branca"
+          />
+        </a>
+        <a
+          href="#"
+          target="_blank"
+          title="Acesse o Whatsapp do Jornada Viagens"
+        >
+          <img
+            src="img/icon-whatsapp.png"
+            alt="Icone do whatsapp na cor branca"
+          />
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
