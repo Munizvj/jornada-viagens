@@ -60,6 +60,11 @@
     background-size: cover;
     background-position: center;
 }
+ .bottom-hero .hero-img4{
+    height: 600px;
+    background: url(../img/footer4-mobile.png);
+    background-size: cover;
+  }
 
 
 .hero h2 {
@@ -108,6 +113,12 @@
     background-size: cover;
   }
 
+  .bottom-hero .hero-img4{
+    height: 600px;
+    background: url(../img/footer4-tablet.png);
+    background-size: cover;
+  }
+
   .hero h2 {
     padding: 88px 60px;
     font-size: 32px;
@@ -139,6 +150,7 @@
     background-size: cover;
   }
 
+ 
   .hero h2 {
     padding: 88px 120px;
   }
